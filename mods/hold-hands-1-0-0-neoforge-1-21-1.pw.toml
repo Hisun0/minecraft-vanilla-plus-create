@@ -1,0 +1,13 @@
+name = "hold_hands-1.0.0-Neoforge-1.21.1"
+filename = "hold_hands-1.0.0-Neoforge-1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://edge.forgecdn.net/files/10022/128/hold_hands-1.0.0-Neoforge-1.21.1.jar"
+hash-format = "sha1"
+hash = "25504c4b47143f489eb9c97bc16ea9bf45817f6a"
+
+[update]
+[update.curseforge]
+file-id = 10022128
+project-id = 1847281

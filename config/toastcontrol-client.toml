@@ -1,0 +1,3 @@
+# Toast Control client config — block vanilla new-recipe toasts so they don't overlap Advancement Plaques
+[blocked_toasts]
+	recipes = true
