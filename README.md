@@ -1,7 +1,7 @@
 # Minecraft Vanilla+ Create 6.0
 
 Auto-updating client modpack metadata (`packwiz`) for **Minecraft `1.21.1` + NeoForge `21.1.268`**.  
-Contains **91 client mods**, configs, and the Complementary Unbound shaderpack.
+Contains **93 client mods**, configs, and the Complementary Unbound shaderpack.
 
 ## Quick Install (MultiMC / Prism Launcher)
 
@@ -26,7 +26,7 @@ https://raw.githubusercontent.com/Hisun0/minecraft-vanilla-plus-create/main/pack
 
 ---
 
-## Mod List (91)
+## Mod List (93)
 
 ### Create & Tech (10)
 - **Create** (`6.0.10`) — core kinetics, trains, and Create 6.0 logistics
@@ -40,7 +40,7 @@ https://raw.githubusercontent.com/Hisun0/minecraft-vanilla-plus-create/main/pack
 - **Create Slice & Dice** (`4.3.4`) — Create + Farmer's Delight slicing/cooking automation
 - **Create: Central Kitchen** (`2.6.2b`) — deep Create + Farmer's Delight addon automation
 
-### Food, Farming & Seasons (11)
+### Food, Farming & Seasons (13)
 - **Farmer's Delight** (`1.3.4`) — cooking, crops, and meals
 - **Brewin' And Chewin'** (`4.5.0`) — cheeses, fermentation, and drinks
 - **Dungeon's Delight** (`1.5.2`) — dungeon and mob-based cuisine
@@ -52,6 +52,8 @@ https://raw.githubusercontent.com/Hisun0/minecraft-vanilla-plus-create/main/pack
 - **Cooking for Blockheads** (`21.1.26`) — multiblock kitchen and recipe book
 - **Spice of Life: Carrot Edition** (`1.16.6`) — food variety grants bonus hearts (server configured up to 20)
 - **Serene Seasons** (`10.1.0.9`) — seasons and greenhouse farming
+- **EverCrops** (`4.4.1`) — catch-up crop growth in unloaded chunks (required by EverCrops: Farmer's Delight)
+- **EverCrops: Farmer's Delight** (`2.0.0`) — catch-up growth for Farmer's Delight crops
 
 ### Building, Decor & Social (10)
 - **Supplementaries** (`4.1.8`) — vanilla-style decor and utilities

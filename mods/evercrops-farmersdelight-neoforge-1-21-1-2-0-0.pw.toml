@@ -1,0 +1,8 @@
+name = "evercrops-farmersdelight-neoforge-1.21.1-2.0.0"
+filename = "evercrops-farmersdelight-neoforge-1.21.1-2.0.0.jar"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/Hisun0/minecraft-vanilla-plus-create/main/files/evercrops-farmersdelight-neoforge-1.21.1-2.0.0.jar"
+hash-format = "sha256"
+hash = "519f55275c58398ca016a806edb529b409dc2a6ea44ec1c2da1d1041e78b9066"

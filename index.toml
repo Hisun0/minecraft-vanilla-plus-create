@@ -188,6 +188,16 @@ hash = "749367ce3e4c0e8167602fe0cd07afd82bc6edd2d3f744e90eb73cc7c4f5be24"
 metafile = true
 
 [[files]]
+file = "mods/evercrops-farmersdelight-neoforge-1-21-1-2-0-0.pw.toml"
+hash = "4ebbc9a9186ffe28daaa193e3bf71bb29e65d46b31c0db3391d9abddc33a99a7"
+metafile = true
+
+[[files]]
+file = "mods/evercrops-neoforge-1-21-1-4-4-1.pw.toml"
+hash = "09bfb4595850a01f228aeb51dd525b6282997a39a246dbd5be2730639b77af7a"
+metafile = true
+
+[[files]]
 file = "mods/explorerscompass-1-21-1-3-4-0-neoforge.pw.toml"
 hash = "109301c82a18ac177e93d6e28e5436153ee034e9af8c50f7ed27154098098626"
 metafile = true
