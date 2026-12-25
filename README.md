@@ -1,7 +1,7 @@
 # Minecraft Vanilla+ Create 6.0
 
 Auto-updating client modpack metadata (`packwiz`) for **Minecraft `1.21.1` + NeoForge `21.1.268`**.  
-Contains **89 client mods**, configs, and the Complementary Unbound shaderpack.
+Contains **91 client mods**, configs, and the Complementary Unbound shaderpack.
 
 ## Quick Install (MultiMC / Prism Launcher)
 
@@ -26,7 +26,7 @@ https://raw.githubusercontent.com/Hisun0/minecraft-vanilla-plus-create/main/pack
 
 ---
 
-## Mod List (89)
+## Mod List (91)
 
 ### Create & Tech (10)
 - **Create** (`6.0.10`) — core kinetics, trains, and Create 6.0 logistics
@@ -66,7 +66,7 @@ https://raw.githubusercontent.com/Hisun0/minecraft-vanilla-plus-create/main/pack
 - **Customizable Elytra** (`2.2.8`) — custom dyed and patterned elytras
 
 ### Exploration, Survival & QoL (11)
-- **Waystones** (`21.1.48`) — fast-travel waystones (server cooldown: 30 min)
+- **Waystones** (`21.1.48`) — fast-travel waystones (no cross-dim, XP cost, 5 min hard CD, 15 min soft fatigue CD, warp plate disabled, scrolls moved to loot/expensive return scroll)
 - **Sophisticated Backpacks** (`3.26.27.2292`) — upgradeable backpacks
 - **Yori3o's Grappling Hooks** (`5.4.0`) — grappling hooks
 - **Carry On** (`2.2.7`) — pick up chests and mobs
@@ -84,7 +84,7 @@ https://raw.githubusercontent.com/Hisun0/minecraft-vanilla-plus-create/main/pack
 - **Dynamic Trees - Terralith** (`1.3.0`) — Terralith tree compatibility
 - **Terralith** (`2.6.2`) — overhauled biomes
 
-### Graphics, UI, Audio & Performance (23)
+### Graphics, UI, Audio & Performance (24)
 - **Sodium** (`0.8.15`) — rendering optimization
 - **Iris Shaders** (`1.8.14-beta.1`) — shader support
 - **Colorwheel** (`1.3.3`) — Iris + Create Flywheel + Sable shader compatibility
@@ -108,8 +108,9 @@ https://raw.githubusercontent.com/Hisun0/minecraft-vanilla-plus-create/main/pack
 - **Default Options** (`21.1.8`) — default keybind presets
 - **Sound Physics Remastered** (`1.5.5`) — cave/room reverb and acoustics
 - **AmbientSounds 6** (`6.4.1`) — ambient nature audio
+- **Inventory Profiles Next** (`2.2.5`) — inventory sorting, profiles, and locked slots
 
-### Libraries & Media (20)
+### Libraries & Media (21)
 - **Sable** (`2.0.7`) — physics sub-levels library for Create Aeronautics
 - **Create: Dragons Plus** (`1.11.9`) — library for Enchantment Industry & Central Kitchen
 - **Balm** (`21.0.68`) — library for Waystones & Cooking for Blockheads
@@ -130,3 +131,4 @@ https://raw.githubusercontent.com/Hisun0/minecraft-vanilla-plus-create/main/pack
 - **Searchables** (`1.0.2`) — library for Controlling
 - **Iceberg** (`1.3.3`) — library for Advancement Plaques
 - **Placebo** (`9.9.4`) — library for Toast Control
+- **libIPN** (`6.6.3`) — library for Inventory Profiles Next
