@@ -63,6 +63,11 @@ hash = "2192c84e2cabe0c7a6d0e3372e1fc7b116427a54fd1638a7cd1420b8cf6ea4e2"
 metafile = true
 
 [[files]]
+file = "mods/clientsort-neoforge-3-89-2-1-21-1.pw.toml"
+hash = "b5e0659a41ef611ad4f14127fe1f7fda2eebe5da44845bdb8b07f85f8e5df31e"
+metafile = true
+
+[[files]]
 file = "mods/cloth-config-15-0-166-neoforge.pw.toml"
 hash = "cdcc2b09c8e7670353c05b52cc36b0d4046effc885ae9f197a569ceba4481e65"
 metafile = true
@@ -243,11 +248,6 @@ hash = "99a84117e12fdce1cd2f04f7944e29063e7f28fdbf18d7f13e6de0cd369b6e4b"
 metafile = true
 
 [[files]]
-file = "mods/inventoryprofilesnext-neoforge-1-21-1-2-2-5.pw.toml"
-hash = "3bc8692ba742be6b91f7e25735c1a9d551eaea462c4ea8184fc46fba0f6087e7"
-metafile = true
-
-[[files]]
 file = "mods/iris-neoforge-1-8-14-beta-1-mc1-21-1.pw.toml"
 hash = "184d84d24367aa7656629cb5a8738adca43cf4f80b27933cc7289a3bd11677b5"
 metafile = true
@@ -270,11 +270,6 @@ metafile = true
 [[files]]
 file = "mods/kotlinforforge-5-13-0-all.pw.toml"
 hash = "d89faa57c32fe41432d4481cdcd47df41b120e62ed279efb20b4c80fecfd0214"
-metafile = true
-
-[[files]]
-file = "mods/libipn-neoforge-1-21-1-6-6-3.pw.toml"
-hash = "8a1a0bbcb5f87d7d6ad5d33df58cdcc9bb03d82f8a11675ba054eba937c77cfe"
 metafile = true
 
 [[files]]
